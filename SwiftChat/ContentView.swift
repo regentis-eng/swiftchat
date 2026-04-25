@@ -22,7 +22,8 @@ struct ContentView: View {
     @StateObject var settings = AppSettings()
     @StateObject var viewModel = ChatViewModel(settings: AppSettings())
     @State var chatInput: String = ""
-    @State private var selectedModel: OpenAIModel = .gpt3_5Turbo
+    @State private var selectedModel: OpenAIModel = .chatgpt5_4
+
     @State private var animate: Bool = false
     @State private var showingSettings = false
     let impactFeedback = UIImpactFeedbackGenerator(style: .medium)
@@ -256,9 +257,14 @@ struct CustomTextField: View {
     }
 }
 
+struct CustomModel: ModelID {
+    var id: String
+}
+
 enum OpenAIModel: String, Hashable, CaseIterable {
     case gpt3_5Turbo = "gpt3_5Turbo"
     case gpt4 = "gpt4"
+    case chatgpt5_4 = "chatgpt5_4"
     
     var displayName: String {
         switch self {
@@ -266,6 +272,8 @@ enum OpenAIModel: String, Hashable, CaseIterable {
             return "GPT-3.5"
         case .gpt4:
             return "GPT-4"
+        case .chatgpt5_4:
+            return "ChatGPT 5.4"
         }
     }
     
@@ -275,9 +283,12 @@ enum OpenAIModel: String, Hashable, CaseIterable {
             return Model.GPT3.gpt3_5Turbo
         case .gpt4:
             return Model.GPT4.gpt4
+        case .chatgpt5_4:
+            return CustomModel(id: "chatgpt-5.4")
         }
     }
 }
+
 
 struct AnimatedCharacterView: View {
     let character: String
