@@ -10,7 +10,7 @@ class APIService {
     private var openAIClient: OpenAIKit.Client
     private var messages: [Chat.Message] = []
     let settings: AppSettings
-    var currentModel: ModelID = Model.GPT3.gpt3_5Turbo
+    var currentModel: ModelID = CustomModelID(id: "chatgpt-5.4")
     var currentTask: Task<Void, Never>?
     
     init(settings: AppSettings) {
