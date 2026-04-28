@@ -15,7 +15,8 @@
 		D6438A5B2A30F8990056A256 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6438A5A2A30F8990056A256 /* APIService.swift */; };
 		D6438A5D2A30F8C50056A256 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6438A5C2A30F8C50056A256 /* ChatViewModel.swift */; };
 		D6438A602A30FF460056A256 /* OpenAIKit in Frameworks */ = {isa = PBXBuildFile; productRef = D6438A5F2A30FF460056A256 /* OpenAIKit */; };
-		D6F96D862A55CADE0037E2E7 /* secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = D6F96D852A55CADE0037E2E7 /* secrets.plist */; };
+			D6F96D862A55CADE0037E2E7 /* secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = D6F96D852A55CADE0037E2E7 /* secrets.plist */; };
+			D6CC541010000000000000A1 /* CustomModelID.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6CC541010000000000000A2 /* CustomModelID.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,7 +28,8 @@
 		D6438A582A30F8640056A256 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChatMessage.swift; path = SwiftChat/ChatMessage.swift; sourceTree = "<group>"; };
 		D6438A5A2A30F8990056A256 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APIService.swift; path = SwiftChat/APIService.swift; sourceTree = "<group>"; };
 		D6438A5C2A30F8C50056A256 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChatViewModel.swift; path = SwiftChat/ChatViewModel.swift; sourceTree = "<group>"; };
-		D6F96D852A55CADE0037E2E7 /* secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = secrets.plist; sourceTree = "<group>"; };
+			D6F96D852A55CADE0037E2E7 /* secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = secrets.plist; sourceTree = "<group>"; };
+			D6CC541010000000000000A2 /* CustomModelID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CustomModelID.swift; path = SwiftChat/CustomModelID.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,7 +64,8 @@
 		D6438A492A30F6E70056A256 /* SwiftChat */ = {
 			isa = PBXGroup;
 			children = (
-				D6438A5A2A30F8990056A256 /* APIService.swift */,
+					D6438A5A2A30F8990056A256 /* APIService.swift */,
+					D6CC541010000000000000A2 /* CustomModelID.swift */,
 				D6438A582A30F8640056A256 /* ChatMessage.swift */,
 				D6438A5C2A30F8C50056A256 /* ChatViewModel.swift */,
 				D6438A4A2A30F6E70056A256 /* SwiftChatApp.swift */,
@@ -162,6 +165,7 @@
 				D6438A592A30F8640056A256 /* ChatMessage.swift in Sources */,
 				D6438A4D2A30F6E70056A256 /* ContentView.swift in Sources */,
 				D6438A5B2A30F8990056A256 /* APIService.swift in Sources */,
+				D6CC541010000000000000A1 /* CustomModelID.swift in Sources */,
 				D6438A5D2A30F8C50056A256 /* ChatViewModel.swift in Sources */,
 				D6438A4B2A30F6E70056A256 /* SwiftChatApp.swift in Sources */,
 			);
